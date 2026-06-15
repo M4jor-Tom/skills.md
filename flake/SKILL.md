@@ -1,5 +1,5 @@
 ---
-name: nix-flake
+name: flake
 description: >
   Use this skill whenever a flake.nix file is present in the project, mentioned by the user,
   or detected in the current directory or any parent directory. Triggers include: any mention
